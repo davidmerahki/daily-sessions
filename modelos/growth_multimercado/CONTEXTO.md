@@ -12,6 +12,8 @@ Corte: HubSpot y reporte de ventas confirmadas del equipo de POK Colombia al 5 d
 | Norteamérica instituciones hispanas | Instituciones de habla hispana en Estados Unidos, Puerto Rico y Canadá | 1 cliente (Cultural Agents), 1 discovery (CUC University, Miami) |
 | España | Instituciones y empresas; mercado por abrir | Sin clientes; 4 discovery y 1 propuesta en seguimiento |
 
+En el modelo, las cuentas grandes de Colombia van como un segmento aparte. Son cuentas que pueden comprar 10.000 credenciales o más: cajas de compensación, EPS, universidades de más de 20.000 estudiantes, SENA, gremios y cámaras. Hay 1 cliente (Comfandi) y 4 negociaciones: UNAD (USD 70.000 cotizado), Unicafam para Nueva EPS (USD 40.000 cotizado), UNAL nacional y Univalle.
+
 Equipo: David está en el cierre de todas las negociaciones y no lleva cartera propia. Ruth lleva las cuentas y los números que estaban a nombre de David. JD prospecta IES; Francely pasó a Colombia (ETDH y colegios). La persona de expansión y activación estaba propuesta para enero de 2027.
 
 ## Resultados 2026 del equipo de POK Colombia
@@ -31,6 +33,27 @@ Fuente: [Ventas y pipeline del equipo de POK Colombia](https://claude.ai/artifac
 - El plan de octubre partía de USD 27.618 vendidos (HubSpot). Confirmado es USD 18.222: HubSpot marca como ganados negocios sin confirmar (Politécnico Internacional, Connect Bogotá, el piloto Merck × Uniandes, Uniquindío incluido en el servicio de merahki).
 - Con ventas confirmadas, la conversión de las negociaciones de instituciones en Colombia es de cerca de 15 %, no 24 %.
 - El sprint de noviembre y diciembre cerró unas 6 ventas, pero con ticket bajo: varias a USD 0,30 por credencial.
+
+## Meta de 2027 y competencia
+
+La meta que fijó David para 2027 es vender USD 300.000. Es 10 veces lo que HubSpot marca como vendido en 2026 (USD 27.600) y 16 veces lo confirmado (USD 18.222). En el modelo solo se llega con cuentas grandes. El escenario «Meta 300k» de `analisis_palancas.py` incluye:
+- Dos personas en cuentas grandes, con 2,5 cuentas nuevas al mes cada una.
+- Conversión de 25 %, ciclo de 7,5 meses y primera compra de USD 25.000.
+- Encima, el plan anterior: Colombia primero, valor por cliente y aliados afuera.
+
+Con eso el modelo vende USD 301.600 en 2027.
+
+Competencia en Colombia: Acreditta, Xertify, Certika y Digisign, por lo menos. Datos de Acreditta S.A.S., del reporte de EMIS del 27-nov-2026 (Cámara de Comercio de Bogotá, sin auditar):
+
+| | 2022 | 2023 | 2024 | 2025 |
+|---|---|---|---|---|
+| Ingresos (COP millones) | 1.472,5 | 1.053,3 | 1.177,8 | 1.726,2 |
+| Utilidad neta (COP millones) | −63,1 | −561,6 | −432,6 | 77,5 |
+
+- Acreditta fue fundada en 2018 y tiene 10 empleados en 2026.
+- Sus ingresos de 2025 equivalen a USD 531.000 a COP 3.249 por dólar, o unos USD 430.000 a COP 4.000.
+- Son ingresos de la sociedad colombiana: pueden incluir clientes de otros países.
+- Faltan los reportes de Xertify, Certika y Digisign. ZoomInfo solo los ubica por debajo de USD 5 millones al año, un dato que no sirve para medir el mercado.
 
 ## HubSpot al 5-dic-2026
 

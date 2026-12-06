@@ -1,7 +1,7 @@
 {
  "titulo": "Growth multimercado de POK",
- "antetitulo": "Modelo de dinámica de sistemas · hipótesis v0.1 · punto de partida con HubSpot y ventas confirmadas al 5-dic-2026 · enero de 2027 a diciembre de 2029",
- "bajada": "Colombia instituciones y empresas, México empresas, Norteamérica instituciones hispanas y España, con la misma estructura: cuentas que se abordan, negociaciones, clientes que emiten y vuelven a comprar, equipo comercial e ingreso que se queda POK. Los puntos de partida de Colombia vienen de HubSpot y del reporte de ventas confirmadas; los demás frentes son supuestos para corregir con datos.",
+ "antetitulo": "Modelo de dinámica de sistemas · hipótesis v0.2 · punto de partida con HubSpot y ventas confirmadas al 5-dic-2026 · enero de 2027 a diciembre de 2029",
+ "bajada": "Colombia instituciones, empresas y cuentas grandes, México empresas, Norteamérica instituciones hispanas y España, con la misma estructura: cuentas que se abordan, negociaciones, clientes que emiten y vuelven a comprar, equipo comercial e ingreso que se queda POK. Los puntos de partida de Colombia vienen de HubSpot y del reporte de ventas confirmadas; los demás frentes son supuestos para corregir con datos.",
  "horizontes": [
   12,
   24,
@@ -39,6 +39,11 @@
   {
    "variable": "ingreso POK CO empresas",
    "titulo": "Ingreso mensual: Colombia empresas",
+   "unidad": "USD por mes"
+  },
+  {
+   "variable": "ingreso POK CO grandes",
+   "titulo": "Ingreso mensual: Colombia cuentas grandes",
    "unidad": "USD por mes"
   },
   {
@@ -102,18 +107,23 @@
    "nombre": "Frente Colombia empresas",
    "descripcion": "Colombia: empresas: el equipo busca cuentas nuevas en este frente."
   },
-  "activar frente MX empresas": {
+  "activar frente CO grandes": {
    "codigo": "F3",
+   "nombre": "Frente Colombia cuentas grandes",
+   "descripcion": "Colombia: cuentas grandes: el equipo busca cuentas nuevas en este frente."
+  },
+  "activar frente MX empresas": {
+   "codigo": "F4",
    "nombre": "Frente México empresas",
    "descripcion": "México: empresas: el equipo busca cuentas nuevas en este frente."
   },
   "activar frente NA IES": {
-   "codigo": "F4",
+   "codigo": "F5",
    "nombre": "Frente Norteamérica instituciones",
    "descripcion": "Norteamérica: instituciones hispanas: el equipo busca cuentas nuevas en este frente."
   },
   "activar frente Espana": {
-   "codigo": "F5",
+   "codigo": "F6",
    "nombre": "Frente España",
    "descripcion": "España: instituciones y empresas: el equipo busca cuentas nuevas en este frente."
   },
@@ -131,6 +141,7 @@
  "grupos": {
   "colombia instituciones": "Colombia instituciones",
   "colombia empresas": "Colombia empresas",
+  "colombia cuentas grandes": "Colombia cuentas grandes",
   "mexico empresas": "México empresas",
   "norteamerica instituciones": "Norteamérica instituciones",
   "espana": "España",
@@ -153,6 +164,10 @@
   "Ingreso acumulado CO empresas",
   "Contribucion acumulada CO empresas",
   "ingreso anual por comercial CO empresas",
+  "Clientes CO grandes",
+  "Ingreso acumulado CO grandes",
+  "Contribucion acumulada CO grandes",
+  "ingreso anual por comercial CO grandes",
   "Clientes MX empresas",
   "Ingreso acumulado MX empresas",
   "Contribucion acumulada MX empresas",

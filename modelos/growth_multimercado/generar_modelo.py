@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Genera growth_multimercado.mdl: modelo de dinámica de sistemas del growth de
 POK en cinco frentes (Colombia instituciones, Colombia empresas, México
-empresas, Norteamérica instituciones hispanas y España) y tablero_config.json.
+empresas, Norteamérica instituciones hispanas y España), con las cuentas grandes de
+Colombia como un segmento aparte, y tablero_config.json.
 
 Este script es la fuente de verdad: para cambiar el modelo, edita los
 parámetros de FRENTES, las ecuaciones o el diagrama aquí y vuelve a ejecutarlo:
@@ -42,8 +43,9 @@ FRENTES = [
                  "HubSpot tiene 773 organizaciones de Colombia en el universo de POK (5-dic-2026)."),
         clientes=(6, "[0,100,1]", "DATO reporte 5-dic-2026: Polisalle, Unipáez, Uniandes y Unicafam compraron en 2026; "
                   "UNAL Medellín y San Buenaventura Cali confirmaron compras que empiezan en 2027."),
-        negociacion=(50, "[0,300,1]", "DATO reporte 5-dic-2026: 58 cuentas de Colombia entre discovery y cierre siguen "
-                     "calientes o tibias; unas 50 son instituciones educativas."),
+        negociacion=(47, "[0,300,1]", "DATO reporte 5-dic-2026: 58 cuentas de Colombia entre discovery y cierre siguen "
+                     "calientes o tibias; unas 50 son instituciones educativas. UNAD, UNAL nacional y Univalle "
+                     "pasan a cuentas grandes."),
         comerciales=(1.5, "[0,10,0.25]", "PALANCA: personas comerciales dedicadas al frente (hoy JD y parte de Francely)."),
         productividad=(4, "[1,10,0.5]", "DATO aproximado: unas 6 cuentas por mes pasan a discovery en Colombia con 1,5 "
                        "personas dedicadas."),
@@ -67,10 +69,11 @@ FRENTES = [
         vista="3 Colombia empresas",
         mercado=(300, "[50,2000,50]", "SUPUESTO: cajas de compensación, gremios, cámaras, empresas con universidad "
                  "corporativa y salud (EPS y farmacéuticas)."),
-        clientes=(3, "[0,100,1]", "DATO reporte 5-dic-2026: Comfandi, Confa y Fedesoft compraron en 2026."),
-        negociacion=(8, "[0,200,1]", "DATO aproximado: cuentas no educativas activas en el pipeline (Unicafam para Nueva EPS, "
-                     "GIZ, Cámara Colombo Japonesa, FOSC, Roche y otras)."),
-        comerciales=(0.75, "[0,10,0.25]", "PALANCA: personas comerciales dedicadas al frente (hoy parte de Ruth)."),
+        clientes=(2, "[0,100,1]", "DATO reporte 5-dic-2026: Confa y Fedesoft compraron en 2026. Comfandi está en "
+                  "cuentas grandes."),
+        negociacion=(7, "[0,200,1]", "DATO aproximado: cuentas no educativas activas en el pipeline (GIZ, Cámara Colombo "
+                     "Japonesa, FOSC, Roche y otras). Unicafam para Nueva EPS está en cuentas grandes."),
+        comerciales=(0.5, "[0,10,0.25]", "PALANCA: personas comerciales dedicadas al frente (hoy parte de Ruth)."),
         productividad=(3, "[1,10,0.5]", "SUPUESTO: cuentas nuevas en negociación por persona al mes."),
         leads=(0, "[0,10,0.5]", "PALANCA: cuentas por mes que llegan solas (merahki, eventos, alianzas)."),
         ciclo=(6, "[2,24,0.5]", "SUPUESTO: meses de la propuesta a la decisión en empresas."),
@@ -85,8 +88,32 @@ FRENTES = [
         costo=(1500, "[500,8000,100]", "SUPUESTO: costo mensual de una persona comercial en Colombia, en USD."),
     ),
     dict(
+        k="CO grandes", grupo="colombia cuentas grandes", titulo="Colombia: cuentas grandes",
+        vista="4 Colombia cuentas grandes",
+        mercado=(150, "[20,1000,10]", "SUPUESTO: cuentas de Colombia que pueden comprar 10.000 credenciales o más: las 43 "
+                 "cajas de compensación, EPS y aseguradoras, universidades de más de 20.000 estudiantes, SENA, gremios "
+                 "y cámaras de comercio."),
+        clientes=(1, "[0,100,1]", "DATO reporte 5-dic-2026: Comfandi compró USD 9.250 en 2026."),
+        negociacion=(4, "[0,200,1]", "DATO reporte 5-dic-2026: UNAD (USD 70.000 cotizado), Unicafam para Nueva EPS "
+                     "(USD 40.000 cotizado), UNAL nacional y Univalle (calientes, sin cotización)."),
+        comerciales=(0.25, "[0,10,0.25]", "PALANCA: personas dedicadas a cuentas grandes (hoy parte de Ruth); David "
+                     "está en el cierre."),
+        productividad=(2, "[0.5,10,0.5]", "SUPUESTO: cuentas grandes nuevas en negociación por persona al mes."),
+        leads=(0, "[0,10,0.5]", "PALANCA: cuentas grandes por mes que llegan solas (referidos, eventos, merahki)."),
+        ciclo=(9, "[2,24,0.5]", "SUPUESTO: meses de la propuesta a la decisión; deciden con comité y presupuesto anual."),
+        conversion=(0.2, "[0.05,0.6,0.01]", "SUPUESTO: sin historia suficiente de cuentas grandes."),
+        paquete=(25000, "[1000,100000,1000]", "SUPUESTO: primera compra promedio de una cuenta grande, en credenciales: "
+                 "entre Comfandi (USD 9.250 vendido) y Nueva EPS (USD 40.000) y UNAD (USD 70.000) cotizados."),
+        precio=(1.0, "[0.2,3,0.05]", "SUPUESTO: precio promedio por credencial en volumen."),
+        emision=(1000, "[100,10000,100]", "SUPUESTO: credenciales que emite al mes una cuenta grande sin acompañamiento."),
+        licencia=(0.3, "[0,1,0.05]", "SUPUESTO: fracción de cuentas grandes con licencia anual o add-ons."),
+        aliados=(0, "[0,1,0.05]", "SUPUESTO: las cuentas grandes se venden directo."),
+        expansion=(0, "[0,5,0.25]", "PALANCA: personas dedicadas a acompañar la emisión y la recompra."),
+        costo=(2000, "[500,8000,100]", "SUPUESTO: costo mensual de una persona para cuentas grandes en Colombia, en USD."),
+    ),
+    dict(
         k="MX empresas", grupo="mexico empresas", titulo="México: empresas",
-        vista="4 Mexico empresas",
+        vista="5 Mexico empresas",
         mercado=(500, "[50,5000,50]", "SUPUESTO: empresas mexicanas con formación interna o certificación de competencias. "
                  "HubSpot tiene 735 organizaciones de México, en su mayoría universidades."),
         clientes=(0, "[0,100,1]", "DATO: POK México no tiene clientes empresa. UniverMilenium es universidad y queda fuera."),
@@ -106,7 +133,7 @@ FRENTES = [
     ),
     dict(
         k="NA IES", grupo="norteamerica instituciones", titulo="Norteamérica: instituciones hispanas",
-        vista="5 Norteamerica instituciones",
+        vista="6 Norteamerica instituciones",
         mercado=(600, "[50,3000,50]", "SUPUESTO: instituciones de habla hispana en Estados Unidos, Puerto Rico y Canadá "
                  "(Hispanic-Serving Institutions y academias). HubSpot tiene 114 organizaciones de esos países."),
         clientes=(1, "[0,100,1]", "DATO reporte: Cultural Agents (Estados Unidos) compró en abril de 2026."),
@@ -126,7 +153,7 @@ FRENTES = [
     ),
     dict(
         k="Espana", grupo="espana", titulo="España: instituciones y empresas",
-        vista="6 Espana",
+        vista="7 Espana",
         mercado=(400, "[50,3000,50]", "SUPUESTO: universidades, escuelas de negocio, centros de FP y empresas. HubSpot "
                  "tiene 162 organizaciones de España."),
         clientes=(0, "[0,100,1]", "DATO: POK España no tiene clientes."),
@@ -298,20 +325,20 @@ def suma(base):
 
 GLOBALES = join(
     group("pok total", "POK como compañía: ingreso, costo, contribución y reinversión en equipo."),
-    eq("ingreso POK total", suma("ingreso POK"), "USD/Month", "Ingreso mensual de POK en los cinco frentes."),
+    eq("ingreso POK total", suma("ingreso POK"), "USD/Month", "Ingreso mensual de POK en los frentes."),
     eq("ingreso anualizado POK", "ingreso POK total*meses por ano", "USD",
        "Ingreso mensual por doce: a qué ritmo anual factura POK en ese mes."),
     level("Ingreso acumulado POK", "ingreso POK total", "0", "USD", "Ingreso de POK acumulado desde enero de 2027.",
           "[0,?]"),
     eq("costo total de los frentes", suma("costo mensual del frente"), "USD/Month",
-       "Costo comercial, de acompañamiento y de marketing de los cinco frentes."),
+       "Costo comercial, de acompañamiento y de marketing de los frentes."),
     eq("contribucion total", "ingreso POK total-costo total de los frentes", "USD/Month",
        "Ingreso menos costo de los frentes (no incluye producto ni administración)."),
     level("Contribucion acumulada POK", "contribucion total", "0", "USD", "Contribución acumulada desde enero de 2027.",
           "[?,?]"),
-    eq("clientes totales", suma("Clientes"), "Cuenta", "Clientes activos en los cinco frentes."),
-    eq("comerciales totales", suma("Comerciales"), "Persona", "Personas comerciales en los cinco frentes."),
-    eq("emision total", suma("emision"), "Credencial/Month", "Credenciales emitidas al mes en los cinco frentes."),
+    eq("clientes totales", suma("Clientes"), "Cuenta", "Clientes activos en los frentes."),
+    eq("comerciales totales", suma("Comerciales"), "Persona", "Personas comerciales en los frentes."),
+    eq("emision total", suma("emision"), "Credencial/Month", "Credenciales emitidas al mes en los frentes."),
     eq("ingreso percibido", "SMOOTH(ingreso POK total,tiempo para percibir el ingreso)", "USD/Month",
        "Ingreso promedio reciente, el que se usa para decidir cuánto reinvertir."),
     eq("presupuesto de reinversion", "fraccion reinvertida en equipo*ingreso percibido", "USD/Month",
@@ -434,10 +461,10 @@ def vista_total():
     for i, f in enumerate(FRENTES):
         k = f["k"]
         sombras[f"ingreso POK {k}"] = (110, 40 + 45 * i)
-        sombras[f"costo mensual del frente {k}"] = (110, 290 + 45 * i)
+        sombras[f"costo mensual del frente {k}"] = (110, 320 + 45 * i)
         sombras[f"Clientes {k}"] = (110, 600 + 45 * i)
-        sombras[f"Comerciales {k}"] = (110, 840 + 45 * i)
-        sombras[f"emision {k}"] = (110, 1080 + 45 * i)
+        sombras[f"Comerciales {k}"] = (110, 880 + 45 * i)
+        sombras[f"emision {k}"] = (110, 1160 + 45 * i)
         sombras[f"peso en la reinversion {k}"] = (520, 960 + 45 * i)
     comunes = ["alcance maximo mensual", "tasa de referidos", "activar referidos", "tiempo para retomar",
                "tiempo de contratacion", "costo por cuenta de marketing", "activar red Colombia",
@@ -445,8 +472,8 @@ def vista_total():
                "fraccion de clientes iniciales recurrentes", "clientes por persona de expansion", "efecto maximo del acompanamiento",
                "abandono anual sin acompanamiento", "reduccion maxima del abandono",
                "costo mensual por persona de expansion", "cuota mensual de licencia", "comision de aliados"]
-    aux = {"ingreso anualizado POK": (420, 40), "meses por ano": (620, 40), "costo total de los frentes": (300, 380),
-           "clientes totales": (300, 690), "comerciales totales": (300, 930), "emision total": (300, 1170),
+    aux = {"ingreso anualizado POK": (420, 40), "meses por ano": (620, 40), "costo total de los frentes": (300, 430),
+           "clientes totales": (300, 710), "comerciales totales": (300, 990), "emision total": (300, 1270),
            "suma de pesos de reinversion": (700, 1050), "ingreso percibido": (620, 700),
            "tiempo para percibir el ingreso": (820, 640), "fraccion reinvertida en equipo": (820, 760),
            "presupuesto de reinversion": (700, 840)}
@@ -608,7 +635,8 @@ def _valores_de_corrida():
 # Configuración del tablero
 # ---------------------------------------------------------------------------
 def configuracion():
-    corto = {"CO IES": "Colombia instituciones", "CO empresas": "Colombia empresas", "MX empresas": "México empresas",
+    corto = {"CO IES": "Colombia instituciones", "CO empresas": "Colombia empresas",
+             "CO grandes": "Colombia cuentas grandes", "MX empresas": "México empresas",
              "NA IES": "Norteamérica instituciones", "Espana": "España"}
     graficos = [{"variable": "ingreso POK total", "titulo": "Ingreso mensual de POK", "unidad": "USD por mes"}]
     graficos += [{"variable": f"ingreso POK {f['k']}", "titulo": f"Ingreso mensual: {corto[f['k']]}",
@@ -636,9 +664,9 @@ def configuracion():
                    "red colombia": "Red de Colombia", "emision y valor": "Emisión, recompra y precio (común)"})
     return {
         "titulo": "Growth multimercado de POK",
-        "antetitulo": "Modelo de dinámica de sistemas · hipótesis v0.1 · punto de partida con HubSpot y ventas "
+        "antetitulo": "Modelo de dinámica de sistemas · hipótesis v0.2 · punto de partida con HubSpot y ventas "
                       "confirmadas al 5-dic-2026 · enero de 2027 a diciembre de 2029",
-        "bajada": "Colombia instituciones y empresas, México empresas, Norteamérica instituciones hispanas y España, "
+        "bajada": "Colombia instituciones, empresas y cuentas grandes, México empresas, Norteamérica instituciones hispanas y España, "
                   "con la misma estructura: cuentas que se abordan, negociaciones, clientes que emiten y vuelven a "
                   "comprar, equipo comercial e ingreso que se queda POK. Los puntos de partida de Colombia vienen de "
                   "HubSpot y del reporte de ventas confirmadas; los demás frentes son supuestos para corregir con datos.",

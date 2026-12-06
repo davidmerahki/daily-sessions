@@ -1,38 +1,53 @@
 {
  "base": {
-  "ingreso_2027": 40267.393953318606,
-  "ingreso_2028": 63059.11753228727,
-  "ingreso_2029": 80998.15474128633,
-  "ingreso_36": 184324.6662268922,
-  "ritmo_anual_36": 89044.19201036301,
-  "contribucion_36": -43375.33377310787,
-  "clientes_36": 60.08539439921856,
+  "ingreso_2027": 70473.31299055307,
+  "ingreso_2028": 96040.13593540384,
+  "ingreso_2029": 115911.9028384834,
+  "ingreso_36": 282425.3517644403,
+  "ritmo_anual_36": 124673.61869455091,
+  "ritmo_anual_12": 84813.73018502964,
+  "contribucion_12": -6926.687009446924,
+  "clientes_12": 26.555724609374785,
+  "contribucion_36": 50225.35176444024,
+  "clientes_36": 55.327653311794265,
   "comerciales_36": 3.0
  },
  "base_por_frente": {
   "CO IES": {
    "clientes_0": 5.999999999999999,
-   "clientes_12": 15.761918194604878,
-   "clientes_36": 32.48475357580986,
-   "ingreso_2027": 18694.145250365254,
-   "ingreso_36": 81837.46633124491,
-   "contribucion_12": -13705.854749634746,
-   "contribucion_36": -15362.533668755043,
-   "bruto_primera_compra": 40064.56201878911,
-   "bruto_recompra": 36253.666169430515,
-   "bruto_licencias": 8832.019824009763
+   "clientes_12": 15.233916094047153,
+   "clientes_36": 30.859973595422048,
+   "ingreso_2027": 18035.951979501064,
+   "ingreso_36": 78641.73500019763,
+   "contribucion_12": -14364.048020498927,
+   "contribucion_36": -18558.264999802355,
+   "bruto_primera_compra": 37647.70109087547,
+   "bruto_recompra": 35693.47647735397,
+   "bruto_licencias": 8487.450196008022
   },
   "CO empresas": {
-   "clientes_0": 2.9999999999999996,
-   "clientes_12": 8.269077188699859,
-   "clientes_36": 17.983549014231727,
-   "ingreso_2027": 15090.679131356674,
-   "ingreso_36": 69836.80330958606,
-   "contribucion_12": 1590.6791313566696,
-   "contribucion_36": 29336.80330958604,
-   "bruto_primera_compra": 39126.650551650884,
-   "bruto_recompra": 17292.520738037267,
-   "bruto_licencias": 14279.898701987086
+   "clientes_0": 2.0,
+   "clientes_12": 5.877000562224239,
+   "clientes_36": 12.219524425632715,
+   "ingreso_2027": 10910.827204671363,
+   "ingreso_36": 48250.15188833305,
+   "contribucion_12": 1910.827204671366,
+   "contribucion_36": 21250.151888333035,
+   "bruto_primera_compra": 26948.926461112354,
+   "bruto_recompra": 12053.968213258424,
+   "bruto_licencias": 9910.921158425828
+  },
+  "CO grandes": {
+   "clientes_0": 1.0,
+   "clientes_12": 1.6752827114110727,
+   "clientes_36": 2.631063481562532,
+   "ingreso_2027": 35043.96423478395,
+   "ingreso_36": 122883.06828984835,
+   "contribucion_12": 29043.964234783944,
+   "contribucion_36": 104883.06828984841,
+   "bruto_primera_compra": 90742.87447427218,
+   "bruto_recompra": 26396.193473344334,
+   "bruto_licencias": 5105.43020204584
   },
   "MX empresas": {
    "clientes_0": 0.0,
@@ -74,70 +89,84 @@
  "persona_mas": {
   "CO IES": {
    "comercial": {
-    "delta_ingreso_36": 26113.717120599293,
-    "delta_contribucion_36": -27886.282879400656,
-    "delta_clientes_36": 13.949555248738974,
+    "delta_ingreso_36": 24273.216627907066,
+    "delta_contribucion_36": -29726.783372092763,
+    "delta_clientes_36": 12.950500471690376,
     "mes_recuperacion": null
    },
    "expansion": {
-    "delta_ingreso_36": 26027.48032806412,
-    "delta_contribucion_36": -27972.519671935726,
-    "delta_clientes_36": 7.210022985313913,
+    "delta_ingreso_36": 23934.7912643241,
+    "delta_contribucion_36": -30065.208735675948,
+    "delta_clientes_36": 6.592904674574342,
     "mes_recuperacion": null
    }
   },
   "CO empresas": {
    "comercial": {
-    "delta_ingreso_36": 77937.46913785231,
-    "delta_contribucion_36": 23937.469137852633,
-    "delta_clientes_36": 24.514217103886494,
+    "delta_ingreso_36": 78335.75152683276,
+    "delta_contribucion_36": 24335.75152683304,
+    "delta_clientes_36": 25.00334112496226,
     "mes_recuperacion": 23
    },
    "expansion": {
-    "delta_ingreso_36": 52982.13700524595,
-    "delta_contribucion_36": -1017.8629947540321,
-    "delta_clientes_36": 8.669321230465812,
+    "delta_ingreso_36": 37017.77849920059,
+    "delta_contribucion_36": -16982.221500799453,
+    "delta_clientes_36": 6.012938538139522,
     "mes_recuperacion": null
+   }
+  },
+  "CO grandes": {
+   "comercial": {
+    "delta_ingreso_36": 317370.7192789308,
+    "delta_contribucion_36": 245370.71927893063,
+    "delta_clientes_36": 7.414875610353874,
+    "mes_recuperacion": 5
+   },
+   "expansion": {
+    "delta_ingreso_36": 80957.8558478168,
+    "delta_contribucion_36": 26957.855847816645,
+    "delta_clientes_36": 1.2628675486721477,
+    "mes_recuperacion": 24
    }
   },
   "MX empresas": {
    "comercial": {
-    "delta_ingreso_36": 44942.67421305363,
-    "delta_contribucion_36": -45057.325786946276,
+    "delta_ingreso_36": 44942.6742130536,
+    "delta_contribucion_36": -45057.32578694633,
     "delta_clientes_36": 12.178975355781134,
     "mes_recuperacion": null
    },
    "expansion": {
-    "delta_ingreso_36": 6840.137522070465,
-    "delta_contribucion_36": -47159.862477929426,
+    "delta_ingreso_36": 6840.137522070145,
+    "delta_contribucion_36": -47159.86247792957,
     "delta_clientes_36": 1.0121600311372916,
     "mes_recuperacion": null
    }
   },
   "NA IES": {
    "comercial": {
-    "delta_ingreso_36": 32842.5175479108,
-    "delta_contribucion_36": -111157.48245208911,
+    "delta_ingreso_36": 32842.51754791092,
+    "delta_contribucion_36": -111157.48245208923,
     "delta_clientes_36": 11.185847286700735,
     "mes_recuperacion": null
    },
    "expansion": {
-    "delta_ingreso_36": 8013.496022545616,
-    "delta_contribucion_36": -45986.503977454406,
+    "delta_ingreso_36": 8013.4960225454415,
+    "delta_contribucion_36": -45986.50397745442,
     "delta_clientes_36": 1.3533292118632758,
     "mes_recuperacion": null
    }
   },
   "Espana": {
    "comercial": {
-    "delta_ingreso_36": 32809.59621702516,
-    "delta_contribucion_36": -93190.40378297461,
+    "delta_ingreso_36": 32809.59621702542,
+    "delta_contribucion_36": -93190.40378297464,
     "delta_clientes_36": 11.170141517845337,
     "mes_recuperacion": null
    },
    "expansion": {
-    "delta_ingreso_36": 6502.509017899196,
-    "delta_contribucion_36": -47497.490982100724,
+    "delta_ingreso_36": 6502.509017898992,
+    "delta_contribucion_36": -47497.4909821008,
     "delta_clientes_36": 1.216736754506755,
     "mes_recuperacion": null
    }
@@ -145,496 +174,554 @@
  },
  "sensibilidad": [
   {
-   "palanca": "precio por credencial CO IES",
+   "palanca": "precio por credencial CO grandes",
    "valor": 1.0,
-   "ingreso_bajo": 162331.87985641116,
-   "ingreso_alto": 206317.45259737308,
-   "contrib_bajo": -65368.12014358882,
-   "contrib_alto": -21382.54740262679
+   "ingreso_bajo": 247108.17196827882,
+   "ingreso_alto": 317742.53156060196,
+   "contrib_bajo": 14908.171968278733,
+   "contrib_alto": 85542.53156060175
   },
   {
-   "palanca": "conversion CO empresas",
-   "valor": 0.3,
-   "ingreso_bajo": 163010.19508979385,
-   "ingreso_alto": 206107.68844821077,
-   "contrib_bajo": -64689.80491020616,
-   "contrib_alto": -21592.311551789247
+   "palanca": "conversion CO grandes",
+   "valor": 0.2,
+   "ingreso_bajo": 249484.1581980984,
+   "ingreso_alto": 315782.1098727939,
+   "contrib_bajo": 17284.158198098357,
+   "contrib_alto": 83582.10987279378
+  },
+  {
+   "palanca": "cuentas por comercial al mes CO grandes",
+   "valor": 2.0,
+   "ingreso_bajo": 258530.9275233136,
+   "ingreso_alto": 306306.9310253029,
+   "contrib_bajo": 26330.927523313465,
+   "contrib_alto": 74106.931025303
+  },
+  {
+   "palanca": "paquete inicial CO grandes",
+   "valor": 25000.0,
+   "ingreso_bajo": 260597.64725542115,
+   "ingreso_alto": 306145.3788155372,
+   "contrib_bajo": 28397.647255421307,
+   "contrib_alto": 73945.37881553742
+  },
+  {
+   "palanca": "precio por credencial CO IES",
+   "valor": 1.0,
+   "ingreso_bajo": 261290.54822790404,
+   "ingreso_alto": 303560.15530097665,
+   "contrib_bajo": 29090.548227903957,
+   "contrib_alto": 71360.15530097653
   },
   {
    "palanca": "conversion CO IES",
    "valor": 0.15,
-   "ingreso_bajo": 166733.31888696036,
-   "ingreso_alto": 202150.85617032874,
-   "contrib_bajo": -60966.68111303975,
-   "contrib_alto": -25549.14382967123
+   "ingreso_bajo": 266240.44778004976,
+   "ingreso_alto": 298791.7623100999,
+   "contrib_bajo": 34040.44778004957,
+   "contrib_alto": 66591.7623100998
   },
   {
-   "palanca": "cuentas por comercial al mes CO empresas",
-   "valor": 3.0,
-   "ingreso_bajo": 166658.47462674804,
-   "ingreso_alto": 202003.8899345415,
-   "contrib_bajo": -61041.52537325202,
-   "contrib_alto": -25696.110065458583
-  },
-  {
-   "palanca": "precio por credencial CO empresas",
-   "valor": 1.0,
-   "ingreso_bajo": 167622.3928790258,
-   "ingreso_alto": 201026.9395747585,
-   "contrib_bajo": -60077.607120974215,
-   "contrib_alto": -26673.060425241372
+   "palanca": "conversion CO empresas",
+   "valor": 0.3,
+   "ingreso_bajo": 267631.8552627161,
+   "ingreso_alto": 297553.92432101857,
+   "contrib_bajo": 35431.85526271614,
+   "contrib_alto": 65353.92432101859
   },
   {
    "palanca": "emision base por cliente CO IES",
    "valor": 60.0,
-   "ingreso_bajo": 170069.12516288413,
-   "ingreso_alto": 199848.0354147367,
-   "contrib_bajo": -57630.87483711595,
-   "contrib_alto": -27851.964585263322
+   "ingreso_bajo": 268441.9864884754,
+   "ingreso_alto": 297620.4390955431,
+   "contrib_bajo": 36241.98648847521,
+   "contrib_alto": 65420.439095542955
   },
   {
-   "palanca": "cuentas por comercial al mes CO IES",
-   "valor": 4.0,
-   "ingreso_bajo": 172725.09369646458,
-   "ingreso_alto": 196029.08113065702,
-   "contrib_bajo": -54974.9063035353,
-   "contrib_alto": -31670.918869342953
+   "palanca": "emision base por cliente CO grandes",
+   "valor": 1000.0,
+   "ingreso_bajo": 271076.8107151315,
+   "ingreso_alto": 295603.15896849503,
+   "contrib_bajo": 38876.81071513124,
+   "contrib_alto": 63403.15896849503
   },
   {
-   "palanca": "paquete inicial CO empresas",
-   "valor": 1500.0,
-   "ingreso_bajo": 176182.463862778,
-   "ingreso_alto": 193479.6460842924,
-   "contrib_bajo": -51517.53613722198,
-   "contrib_alto": -34220.35391570764
+   "palanca": "cuentas por comercial al mes CO empresas",
+   "valor": 3.0,
+   "ingreso_bajo": 270682.6630260421,
+   "ingreso_alto": 294173.8252816007,
+   "contrib_bajo": 38482.663026042,
+   "contrib_alto": 61973.82528160054
+  },
+  {
+   "palanca": "precio por credencial CO empresas",
+   "valor": 1.0,
+   "ingreso_bajo": 270898.37213654234,
+   "ingreso_alto": 293952.33139233827,
+   "contrib_bajo": 38698.37213654221,
+   "contrib_alto": 61752.331392338274
   },
   {
    "palanca": "abandono anual sin acompanamiento",
    "valor": 0.35,
-   "ingreso_bajo": 193310.07014341783,
-   "ingreso_alto": 176647.13558877827,
-   "contrib_bajo": -34389.92985658213,
-   "contrib_alto": -51052.86441122164
+   "ingreso_bajo": 294779.2587456617,
+   "ingreso_alto": 271953.4646959866,
+   "contrib_bajo": 62579.25874566188,
+   "contrib_alto": 39753.4646959867
+  },
+  {
+   "palanca": "cuentas por comercial al mes CO IES",
+   "valor": 4.0,
+   "ingreso_bajo": 271637.17714050645,
+   "ingreso_alto": 293307.6182918434,
+   "contrib_bajo": 39437.177140506625,
+   "contrib_alto": 61107.61829184331
+  },
+  {
+   "palanca": "ciclo de venta CO grandes",
+   "valor": 9.0,
+   "ingreso_bajo": 292232.0678066728,
+   "ingreso_alto": 273555.78245431476,
+   "contrib_bajo": 60032.06780667281,
+   "contrib_alto": 41355.78245431468
   },
   {
    "palanca": "cuota mensual de licencia",
    "valor": 250.0,
-   "ingreso_bajo": 176188.19535972015,
-   "ingreso_alto": 192461.13709406444,
-   "contrib_bajo": -51511.80464027993,
-   "contrib_alto": -35238.86290593563
-  },
-  {
-   "palanca": "emision base por cliente CO empresas",
-   "valor": 100.0,
-   "ingreso_bajo": 176922.59589298675,
-   "ingreso_alto": 192728.7036362959,
-   "contrib_bajo": -50777.404107013215,
-   "contrib_alto": -34971.29636370411
+   "ingreso_bajo": 274142.578478252,
+   "ingreso_alto": 290708.1250506284,
+   "contrib_bajo": 41942.57847825217,
+   "contrib_alto": 58508.12505062836
   },
   {
    "palanca": "paquete inicial CO IES",
    "valor": 1000.0,
-   "ingreso_bajo": 178032.79866908817,
-   "ingreso_alto": 191863.5353863475,
-   "contrib_bajo": -49667.20133091188,
-   "contrib_alto": -35836.46461365247
+   "ingreso_bajo": 276654.2909178769,
+   "ingreso_alto": 289386.3855138636,
+   "contrib_bajo": 44454.290917876824,
+   "contrib_alto": 57186.38551386366
+  },
+  {
+   "palanca": "paquete inicial CO empresas",
+   "valor": 1500.0,
+   "ingreso_bajo": 276862.8731727082,
+   "ingreso_alto": 288689.77717611217,
+   "contrib_bajo": 44662.87317270816,
+   "contrib_alto": 56489.777176111915
   },
   {
    "palanca": "clientes por persona de expansion",
    "valor": 40.0,
-   "ingreso_bajo": 178165.24603418086,
-   "ingreso_alto": 189783.62466341292,
-   "contrib_bajo": -49534.75396581904,
-   "contrib_alto": -37916.37533658721
+   "ingreso_bajo": 276351.1701348668,
+   "ingreso_alto": 287765.40895467857,
+   "contrib_bajo": 44151.170134866654,
+   "contrib_alto": 55565.408954678656
+  },
+  {
+   "palanca": "emision base por cliente CO empresas",
+   "valor": 100.0,
+   "ingreso_bajo": 277263.75686089706,
+   "ingreso_alto": 288281.97479441884,
+   "contrib_bajo": 45063.75686089721,
+   "contrib_alto": 56081.97479441877
   },
   {
    "palanca": "ciclo de venta CO IES",
    "valor": 9.8,
-   "ingreso_bajo": 190490.0898048672,
-   "ingreso_alto": 178907.55114118717,
-   "contrib_bajo": -37209.9101951327,
-   "contrib_alto": -48792.44885881285
+   "ingreso_bajo": 288198.4425648102,
+   "ingreso_alto": 277376.7102384621,
+   "contrib_bajo": 55998.44256481035,
+   "contrib_alto": 45176.710238462125
   },
   {
    "palanca": "efecto maximo del acompanamiento",
    "valor": 1.0,
-   "ingreso_bajo": 179382.42548641714,
-   "ingreso_alto": 189391.71043412166,
-   "contrib_bajo": -48317.574513583,
-   "contrib_alto": -38308.28956587851
-  },
-  {
-   "palanca": "ciclo de venta CO empresas",
-   "valor": 6.0,
-   "ingreso_bajo": 189492.15911922994,
-   "ingreso_alto": 179586.41020537177,
-   "contrib_bajo": -38207.84088077004,
-   "contrib_alto": -48113.58979462831
-  },
-  {
-   "palanca": "efecto maximo de la red",
-   "valor": 0.5,
-   "ingreso_bajo": 180090.84703693434,
-   "ingreso_alto": 188764.66006728038,
-   "contrib_bajo": -47609.15296306573,
-   "contrib_alto": -38935.3399327195
-  },
-  {
-   "palanca": "fraccion con licencia CO empresas",
-   "valor": 0.15,
-   "ingreso_bajo": 180075.89858188288,
-   "ingreso_alto": 188573.43387190168,
-   "contrib_bajo": -47624.10141811718,
-   "contrib_alto": -39126.56612809835
+   "ingreso_bajo": 277464.85618411645,
+   "ingreso_alto": 287511.1236150306,
+   "contrib_bajo": 45264.85618411661,
+   "contrib_alto": 55311.12361503035
   },
   {
    "palanca": "conversion MX empresas",
    "valor": 0.2,
-   "ingreso_bajo": 180896.7028816593,
-   "ingreso_alto": 187796.21978780552,
-   "contrib_bajo": -46803.29711834073,
-   "contrib_alto": -39903.78021219459
+   "ingreso_bajo": 278997.3884192073,
+   "ingreso_alto": 285896.90532535355,
+   "contrib_bajo": 46797.38841920727,
+   "contrib_alto": 53696.905325353524
   },
   {
    "palanca": "cuentas por comercial al mes MX empresas",
    "valor": 3.0,
-   "ingreso_bajo": 180947.93359695,
-   "ingreso_alto": 187700.55515662616,
-   "contrib_bajo": -46752.06640304991,
-   "contrib_alto": -39999.444843373734
+   "ingreso_bajo": 279048.6191344981,
+   "ingreso_alto": 285801.240694174,
+   "contrib_bajo": 46848.61913449813,
+   "contrib_alto": 53601.24069417432
+  },
+  {
+   "palanca": "ciclo de venta CO empresas",
+   "valor": 6.0,
+   "ingreso_bajo": 285932.61814513826,
+   "ingreso_alto": 279198.96168659953,
+   "contrib_bajo": 53732.61814513828,
+   "contrib_alto": 46998.96168659963
   },
   {
    "palanca": "conversion Espana",
    "valor": 0.2,
-   "ingreso_bajo": 181041.1044580737,
-   "ingreso_alto": 187647.7444877457,
-   "contrib_bajo": -46658.89554192619,
-   "contrib_alto": -40052.25551225421
+   "ingreso_bajo": 279141.78999562206,
+   "ingreso_alto": 285748.4300252938,
+   "contrib_bajo": 46941.789995621824,
+   "contrib_alto": 53548.430025293885
   },
   {
    "palanca": "precio por credencial MX empresas",
    "valor": 1.2,
-   "ingreso_bajo": 181318.0025419659,
-   "ingreso_alto": 187331.32991181847,
-   "contrib_bajo": -46381.99745803413,
-   "contrib_alto": -40368.67008818146
+   "ingreso_bajo": 279418.68807951396,
+   "ingreso_alto": 285432.01544936653,
+   "contrib_bajo": 47218.68807951391,
+   "contrib_alto": 53232.01544936661
+  },
+  {
+   "palanca": "fraccion con licencia CO empresas",
+   "valor": 0.15,
+   "ingreso_bajo": 279477.2858258383,
+   "ingreso_alto": 285373.4177030422,
+   "contrib_bajo": 47277.285825838386,
+   "contrib_alto": 53173.41770304211
+  },
+  {
+   "palanca": "efecto maximo de la red",
+   "valor": 0.5,
+   "ingreso_bajo": 279588.3914227267,
+   "ingreso_alto": 285376.5000966165,
+   "contrib_bajo": 47388.39142272677,
+   "contrib_alto": 53176.50009661667
   },
   {
    "palanca": "precio por credencial Espana",
    "valor": 1.5,
-   "ingreso_bajo": 181537.9950639995,
-   "ingreso_alto": 187111.33738978498,
-   "contrib_bajo": -46162.00493600048,
-   "contrib_alto": -40588.662610215106
+   "ingreso_bajo": 279638.6806015478,
+   "ingreso_alto": 285212.022927333,
+   "contrib_bajo": 47438.68060154753,
+   "contrib_alto": 53012.022927332924
   },
   {
    "palanca": "conversion NA IES",
    "valor": 0.2,
-   "ingreso_bajo": 181635.2982855936,
-   "ingreso_alto": 187043.02423784227,
-   "contrib_bajo": -46064.70171440642,
-   "contrib_alto": -40656.97576215778
+   "ingreso_bajo": 279735.9838231419,
+   "ingreso_alto": 285143.7097753901,
+   "contrib_bajo": 47535.983823141636,
+   "contrib_alto": 52943.70977539027
   },
   {
    "palanca": "precio por credencial NA IES",
    "valor": 1.5,
-   "ingreso_bajo": 181652.13179216313,
-   "ingreso_alto": 186997.20066162123,
-   "contrib_bajo": -46047.86820783688,
-   "contrib_alto": -40702.79933837867
-  },
-  {
-   "palanca": "comision de aliados",
-   "valor": 0.25,
-   "ingreso_bajo": 186948.2417630934,
-   "ingreso_alto": 181701.09069069088,
-   "contrib_bajo": -40751.758236906426,
-   "contrib_alto": -45998.909309309114
-  },
-  {
-   "palanca": "fraccion con licencia CO IES",
-   "valor": 0.05,
-   "ingreso_bajo": 181766.21269799973,
-   "ingreso_alto": 186883.11975578472,
-   "contrib_bajo": -45933.78730200027,
-   "contrib_alto": -40816.88024421528
+   "ingreso_bajo": 279752.8173297111,
+   "ingreso_alto": 285097.8861991695,
+   "contrib_bajo": 47552.81732971119,
+   "contrib_alto": 52897.88619916931
   },
   {
    "palanca": "cuentas por comercial al mes NA IES",
    "valor": 3.0,
-   "ingreso_bajo": 181858.20568450078,
-   "ingreso_alto": 186790.66946571888,
-   "contrib_bajo": -45841.794315499166,
-   "contrib_alto": -40909.330534281195
+   "ingreso_bajo": 279958.891222049,
+   "ingreso_alto": 284891.3550032668,
+   "contrib_bajo": 47758.891222048864,
+   "contrib_alto": 52691.35500326691
   },
   {
    "palanca": "cuentas por comercial al mes Espana",
    "valor": 3.0,
-   "ingreso_bajo": 181859.04742920605,
-   "ingreso_alto": 186789.59967262772,
-   "contrib_bajo": -45840.952570793845,
-   "contrib_alto": -40910.400327372154
+   "ingreso_bajo": 279959.73296675406,
+   "ingreso_alto": 284890.2852101758,
+   "contrib_bajo": 47759.73296675418,
+   "contrib_alto": 52690.285210175854
   },
   {
-   "palanca": "paquete inicial MX empresas",
-   "valor": 1500.0,
-   "ingreso_bajo": 182576.85693958894,
-   "ingreso_alto": 186248.0222704084,
-   "contrib_bajo": -45123.14306041105,
-   "contrib_alto": -41451.977729591665
-  },
-  {
-   "palanca": "paquete inicial Espana",
-   "valor": 1000.0,
-   "ingreso_bajo": 182675.79828948932,
-   "ingreso_alto": 186134.20234593714,
-   "contrib_bajo": -45024.20171051064,
-   "contrib_alto": -41565.797654062895
+   "palanca": "fraccion con licencia CO IES",
+   "valor": 0.05,
+   "ingreso_bajo": 279967.6348009173,
+   "ingreso_alto": 284883.0687279633,
+   "contrib_bajo": 47767.634800917265,
+   "contrib_alto": 52683.068727963226
   },
   {
    "palanca": "tasa de referidos",
    "valor": 0.015,
-   "ingreso_bajo": 182768.852352997,
-   "ingreso_alto": 185897.89527051136,
-   "contrib_bajo": -44931.14764700302,
-   "contrib_alto": -41802.10472948858
+   "ingreso_bajo": 280000.41844836687,
+   "ingreso_alto": 284873.9534028608,
+   "contrib_bajo": 47800.41844836681,
+   "contrib_alto": 52673.95340286091
   },
   {
-   "palanca": "paquete inicial NA IES",
-   "valor": 1000.0,
-   "ingreso_bajo": 183003.2415062424,
-   "ingreso_alto": 185806.0648529768,
-   "contrib_bajo": -44696.75849375768,
-   "contrib_alto": -41893.93514702328
-  },
-  {
-   "palanca": "fraccion vendida por aliados CO IES",
-   "valor": 0.2,
-   "ingreso_bajo": 185616.8367479119,
-   "ingreso_alto": 183032.4957058727,
-   "contrib_bajo": -42083.163252088154,
-   "contrib_alto": -44667.50429412741
-  },
-  {
-   "palanca": "emision base por cliente NA IES",
-   "valor": 60.0,
-   "ingreso_bajo": 183156.00349615098,
-   "ingreso_alto": 185650.72843355074,
-   "contrib_bajo": -44543.996503849026,
-   "contrib_alto": -42049.271566449315
-  },
-  {
-   "palanca": "emision base por cliente MX empresas",
-   "valor": 100.0,
-   "ingreso_bajo": 183265.80502251993,
-   "ingreso_alto": 185555.87103529414,
-   "contrib_bajo": -44434.194977480096,
-   "contrib_alto": -42144.12896470576
-  },
-  {
-   "palanca": "emision base por cliente Espana",
-   "valor": 60.0,
-   "ingreso_bajo": 183369.81673860573,
-   "ingreso_alto": 185437.08651079953,
-   "contrib_bajo": -44330.18326139427,
-   "contrib_alto": -42262.91348920055
-  },
-  {
-   "palanca": "ciclo de venta Espana",
-   "valor": 9.0,
-   "ingreso_bajo": 185409.92415561795,
-   "ingreso_alto": 183369.59149796073,
-   "contrib_bajo": -42290.075844382074,
-   "contrib_alto": -44330.4085020394
-  },
-  {
-   "palanca": "ciclo de venta NA IES",
-   "valor": 9.0,
-   "ingreso_bajo": 185304.15416946055,
-   "ingreso_alto": 183480.4578831663,
-   "contrib_bajo": -42395.84583053934,
-   "contrib_alto": -44219.542116833836
-  },
-  {
-   "palanca": "ciclo de venta MX empresas",
-   "valor": 6.0,
-   "ingreso_bajo": 185195.4802116204,
-   "ingreso_alto": 183528.60614198222,
-   "contrib_bajo": -42504.51978837968,
-   "contrib_alto": -44171.39385801759
+   "palanca": "comision de aliados",
+   "valor": 0.25,
+   "ingreso_bajo": 284832.4172201094,
+   "ingreso_alto": 280018.2863087711,
+   "contrib_bajo": 52632.417220109324,
+   "contrib_alto": 47818.28630877116
   },
   {
    "palanca": "fraccion de clientes iniciales recurrentes",
    "valor": 0.3,
-   "ingreso_bajo": 183524.7410515039,
-   "ingreso_alto": 185124.5914022804,
-   "contrib_bajo": -44175.25894849609,
-   "contrib_alto": -42575.40859771957
+   "ingreso_bajo": 280518.1833079879,
+   "ingreso_alto": 284332.52022089285,
+   "contrib_bajo": 48318.183307987936,
+   "contrib_alto": 52132.52022089262
   },
   {
-   "palanca": "fraccion vendida por aliados CO empresas",
-   "valor": 0.1,
-   "ingreso_bajo": 184861.87240619678,
-   "ingreso_alto": 183787.46004758772,
-   "contrib_bajo": -42838.12759380328,
-   "contrib_alto": -43912.5399524123
+   "palanca": "paquete inicial MX empresas",
+   "valor": 1500.0,
+   "ingreso_bajo": 280677.542477137,
+   "ingreso_alto": 284348.7078079564,
+   "contrib_bajo": 48477.54247713695,
+   "contrib_alto": 52148.70780795638
+  },
+  {
+   "palanca": "paquete inicial Espana",
+   "valor": 1000.0,
+   "ingreso_bajo": 280776.48382703745,
+   "ingreso_alto": 284234.88788348535,
+   "contrib_bajo": 48576.48382703736,
+   "contrib_alto": 52034.88788348517
+  },
+  {
+   "palanca": "fraccion con licencia CO grandes",
+   "valor": 0.3,
+   "ingreso_bajo": 280877.61107364733,
+   "ingreso_alto": 283973.0924552333,
+   "contrib_bajo": 48677.61107364728,
+   "contrib_alto": 51773.09245523322
+  },
+  {
+   "palanca": "paquete inicial NA IES",
+   "valor": 1000.0,
+   "ingreso_bajo": 281103.9270437903,
+   "ingreso_alto": 283906.7503905248,
+   "contrib_bajo": 48903.92704379036,
+   "contrib_alto": 51706.7503905248
+  },
+  {
+   "palanca": "emision base por cliente NA IES",
+   "valor": 60.0,
+   "ingreso_bajo": 281256.68903369893,
+   "ingreso_alto": 283751.41397109884,
+   "contrib_bajo": 49056.689033699055,
+   "contrib_alto": 51551.41397109875
+  },
+  {
+   "palanca": "fraccion vendida por aliados CO IES",
+   "valor": 0.2,
+   "ingreso_bajo": 283667.06336970656,
+   "ingreso_alto": 281183.6401591741,
+   "contrib_bajo": 51467.06336970652,
+   "contrib_alto": 48983.64015917396
+  },
+  {
+   "palanca": "emision base por cliente MX empresas",
+   "valor": 100.0,
+   "ingreso_bajo": 281366.490560068,
+   "ingreso_alto": 283656.55657284224,
+   "contrib_bajo": 49166.49056006798,
+   "contrib_alto": 51456.556572842244
+  },
+  {
+   "palanca": "emision base por cliente Espana",
+   "valor": 60.0,
+   "ingreso_bajo": 281470.5022761537,
+   "ingreso_alto": 283537.7720483475,
+   "contrib_bajo": 49270.502276153755,
+   "contrib_alto": 51337.77204834752
+  },
+  {
+   "palanca": "ciclo de venta Espana",
+   "valor": 9.0,
+   "ingreso_bajo": 283510.609693166,
+   "ingreso_alto": 281470.27703550865,
+   "contrib_bajo": 51310.60969316604,
+   "contrib_alto": 49270.27703550865
+  },
+  {
+   "palanca": "ciclo de venta NA IES",
+   "valor": 9.0,
+   "ingreso_bajo": 283404.8397070088,
+   "ingreso_alto": 281581.1434207142,
+   "contrib_bajo": 51204.839707008694,
+   "contrib_alto": 49381.14342071424
+  },
+  {
+   "palanca": "ciclo de venta MX empresas",
+   "valor": 6.0,
+   "ingreso_bajo": 283296.1657491685,
+   "ingreso_alto": 281629.2916795305,
+   "contrib_bajo": 51096.16574916833,
+   "contrib_alto": 49429.291679530405
   },
   {
    "palanca": "fraccion con licencia NA IES",
    "valor": 0.1,
-   "ingreso_bajo": 183817.62609355134,
-   "ingreso_alto": 184831.70636023307,
-   "contrib_bajo": -43882.37390644873,
-   "contrib_alto": -42868.29363976682
+   "ingreso_bajo": 281918.3116310993,
+   "ingreso_alto": 282932.3918977814,
+   "contrib_bajo": 49718.31163109928,
+   "contrib_alto": 50732.3918977812
   },
   {
    "palanca": "fraccion con licencia Espana",
    "valor": 0.1,
-   "ingreso_bajo": 183873.5107585039,
-   "ingreso_alto": 184775.8216952806,
-   "contrib_bajo": -43826.48924149621,
-   "contrib_alto": -42924.17830471935
+   "ingreso_bajo": 281974.19629605196,
+   "ingreso_alto": 282876.50723282865,
+   "contrib_bajo": 49774.1962960518,
+   "contrib_alto": 50676.5072328287
+  },
+  {
+   "palanca": "fraccion vendida por aliados CO empresas",
+   "valor": 0.1,
+   "ingreso_bajo": 282796.50677896594,
+   "ingreso_alto": 282054.1967499146,
+   "contrib_bajo": 50596.5067789659,
+   "contrib_alto": 49854.19674991462
   },
   {
    "palanca": "fraccion con licencia MX empresas",
    "valor": 0.1,
-   "ingreso_bajo": 183953.61213535137,
-   "ingreso_alto": 184695.72031843296,
-   "contrib_bajo": -43746.38786464863,
-   "contrib_alto": -43004.279681567015
+   "ingreso_bajo": 282054.29767289915,
+   "ingreso_alto": 282796.4058559811,
+   "contrib_bajo": 49854.29767289943,
+   "contrib_alto": 50596.40585598108
   },
   {
    "palanca": "fraccion vendida por aliados MX empresas",
    "valor": 0.3,
-   "ingreso_bajo": 184598.5352357949,
-   "ingreso_alto": 184050.79721798952,
-   "contrib_bajo": -43101.46476420503,
-   "contrib_alto": -43649.2027820105
+   "ingreso_bajo": 282699.22077334306,
+   "ingreso_alto": 282151.4827555377,
+   "contrib_bajo": 50499.220773343,
+   "contrib_alto": 49951.48275553749
   },
   {
    "palanca": "fraccion vendida por aliados Espana",
    "valor": 0.3,
-   "ingreso_bajo": 184587.1927105097,
-   "ingreso_alto": 184062.13974327492,
-   "contrib_bajo": -43112.80728949039,
-   "contrib_alto": -43637.86025672517
+   "ingreso_bajo": 282687.87824805774,
+   "ingreso_alto": 282162.82528082293,
+   "contrib_bajo": 50487.878248057656,
+   "contrib_alto": 49962.82528082285
   },
   {
    "palanca": "fraccion vendida por aliados NA IES",
    "valor": 0.3,
-   "ingreso_bajo": 184582.46957024923,
-   "ingreso_alto": 184066.8628835351,
-   "contrib_bajo": -43117.53042975075,
-   "contrib_alto": -43633.13711646485
+   "ingreso_bajo": 282683.1551077971,
+   "ingreso_alto": 282167.5484210829,
+   "contrib_bajo": 50483.1551077973,
+   "contrib_alto": 49967.548421083244
+  },
+  {
+   "palanca": "mercado alcanzable CO grandes",
+   "valor": 150.0,
+   "ingreso_bajo": 282317.8103872598,
+   "ingreso_alto": 282483.3640791918,
+   "contrib_bajo": 50117.81038725986,
+   "contrib_alto": 50283.36407919168
   },
   {
    "palanca": "mercado alcanzable CO empresas",
    "valor": 300.0,
-   "ingreso_bajo": 184150.32078652797,
-   "ingreso_alto": 184419.03913703145,
-   "contrib_bajo": -43549.679213472125,
-   "contrib_alto": -43280.960862968444
+   "ingreso_bajo": 282341.27435050724,
+   "ingreso_alto": 282470.79045771854,
+   "contrib_bajo": 50141.27435050727,
+   "contrib_alto": 50270.7904577185
   },
   {
    "palanca": "mercado alcanzable CO IES",
    "valor": 1000.0,
-   "ingreso_bajo": 184248.29511416092,
-   "ingreso_alto": 184365.89959696666,
-   "contrib_bajo": -43451.704885839026,
-   "contrib_alto": -43334.10040303336
+   "ingreso_bajo": 282358.4698591841,
+   "ingreso_alto": 282461.45691420516,
+   "contrib_bajo": 50158.46985918409,
+   "contrib_alto": 50261.45691420516
   },
   {
    "palanca": "tiempo para retomar",
    "valor": 6.0,
-   "ingreso_bajo": 184358.27529344632,
-   "ingreso_alto": 184296.15447425077,
-   "contrib_bajo": -43341.72470655369,
-   "contrib_alto": -43403.8455257493
+   "ingreso_bajo": 282460.1640285226,
+   "ingreso_alto": 282395.82021587115,
+   "contrib_bajo": 50260.16402852272,
+   "contrib_alto": 50195.820215871034
   },
   {
    "palanca": "mercado alcanzable Espana",
    "valor": 400.0,
-   "ingreso_bajo": 184321.70608817428,
-   "ingreso_alto": 184326.26117751154,
-   "contrib_bajo": -43378.29391182577,
-   "contrib_alto": -43373.73882248851
+   "ingreso_bajo": 282422.39162572235,
+   "ingreso_alto": 282426.94671505963,
+   "contrib_bajo": 50222.391625722325,
+   "contrib_alto": 50226.946715059516
   },
   {
    "palanca": "mercado alcanzable NA IES",
    "valor": 600.0,
-   "ingreso_bajo": 184322.60674481498,
-   "ingreso_alto": 184325.77567403347,
-   "contrib_bajo": -43377.39325518496,
-   "contrib_alto": -43374.22432596663
+   "ingreso_bajo": 282423.2922823632,
+   "ingreso_alto": 282426.46121158137,
+   "contrib_bajo": 50223.29228236306,
+   "contrib_alto": 50226.46121158144
   },
   {
    "palanca": "mercado alcanzable MX empresas",
    "valor": 500.0,
-   "ingreso_bajo": 184322.6566725713,
-   "ingreso_alto": 184325.74875692322,
-   "contrib_bajo": -43377.343327428745,
-   "contrib_alto": -43374.25124307701
+   "ingreso_bajo": 282423.3422101192,
+   "ingreso_alto": 282426.4342944712,
+   "contrib_bajo": 50223.34221011926,
+   "contrib_alto": 50226.43429447101
   },
   {
    "palanca": "alcance maximo mensual",
    "valor": 0.08,
-   "ingreso_bajo": 184324.6662268922,
-   "ingreso_alto": 184324.6662268922,
-   "contrib_bajo": -43375.33377310787,
-   "contrib_alto": -43375.33377310787
+   "ingreso_bajo": 282425.3517644403,
+   "ingreso_alto": 282425.3517644403,
+   "contrib_bajo": 50225.35176444024,
+   "contrib_alto": 50225.35176444024
   }
  ],
  "escenarios": {
-  "Base: el equipo de hoy repartido en los cinco frentes": {
-   "ingreso_2027": 40267.393953318606,
-   "ingreso_2028": 63059.11753228727,
-   "ingreso_2029": 80998.15474128633,
-   "ingreso_36": 184324.6662268922,
-   "ritmo_anual_36": 89044.19201036301,
-   "contribucion_36": -43375.33377310787,
-   "clientes_36": 60.08539439921856,
+  "Base: el equipo de hoy": {
+   "ingreso_2027": 70473.31299055307,
+   "ingreso_2028": 96040.13593540384,
+   "ingreso_2029": 115911.9028384834,
+   "ingreso_36": 282425.3517644403,
+   "ritmo_anual_36": 124673.61869455091,
+   "ritmo_anual_12": 84813.73018502964,
+   "contribucion_12": -6926.687009446924,
+   "clientes_12": 26.555724609374785,
+   "contribucion_36": 50225.35176444024,
+   "clientes_36": 55.327653311794265,
    "comerciales_36": 3.0,
    "cambios": {}
   },
-  "Colombia primero: +1 comercial en empresas y 1 persona de expansión": {
-   "ingreso_2027": 58856.27181296396,
-   "ingreso_2028": 121455.19062609164,
-   "ingreso_2029": 172049.56784211088,
-   "ingreso_36": 352361.0302811665,
-   "ritmo_anual_36": 193101.74373554226,
-   "contribucion_36": 3161.030281166503,
-   "clientes_36": 101.85650690603998,
+  "Colombia primero: +1 comercial en empresas y 1,5 personas de expansión": {
+   "ingreso_2027": 87446.09959433106,
+   "ingreso_2028": 151713.1636812366,
+   "ingreso_2029": 206177.70221230664,
+   "ingreso_36": 445336.9654878743,
+   "ritmo_anual_36": 228862.62027907593,
+   "ritmo_anual_12": 119860.43436394751,
+   "contribucion_12": -30453.900405668963,
+   "clientes_12": 34.569133416815035,
+   "contribucion_36": 91636.96548787413,
+   "clientes_36": 97.01766835600448,
    "comerciales_36": 4.0,
    "cambios": {
-    "comerciales asignados CO empresas": 1.75,
+    "comerciales asignados CO empresas": 1.5,
     "personas de expansion CO IES": 1,
     "personas de expansion CO empresas": 0.5
    }
   },
-  "Abrir afuera: +1 comercial en México, Norteamérica y España": {
-   "ingreso_2027": 57641.65501212288,
-   "ingreso_2028": 102058.81053581709,
-   "ingreso_2029": 135218.98865694212,
-   "ingreso_36": 294919.4542048821,
-   "ritmo_anual_36": 149970.56206538097,
-   "contribucion_36": -292780.54579511815,
-   "clientes_36": 94.62035855954576,
-   "comerciales_36": 6.0,
-   "cambios": {
-    "comerciales asignados MX empresas": 1.25,
-    "comerciales asignados NA IES": 1.25,
-    "comerciales asignados Espana": 1.25
-   }
-  },
   "Valor por cliente: acompañamiento, licencias y menos comisión": {
-   "ingreso_2027": 54064.38368869924,
-   "ingreso_2028": 103622.48079085382,
-   "ingreso_2029": 154964.90213095915,
-   "ingreso_36": 312651.7666105122,
-   "ritmo_anual_36": 177829.93579095902,
-   "contribucion_36": 17451.766610512183,
-   "clientes_36": 75.82181919909381,
+   "ingreso_2027": 81770.58947560802,
+   "ingreso_2028": 128864.7380846882,
+   "ingreso_2029": 176732.87450382859,
+   "ingreso_36": 387368.2020641248,
+   "ritmo_anual_36": 200978.17297471414,
+   "ritmo_anual_12": 105437.19580084382,
+   "contribucion_12": -18129.410524392013,
+   "clientes_12": 27.89389102636528,
+   "contribucion_36": 87668.20206412503,
+   "clientes_36": 68.14914386059787,
    "comerciales_36": 3.0,
    "cambios": {
     "personas de expansion CO IES": 1,
@@ -644,32 +731,35 @@
     "fraccion vendida por aliados CO IES": 0.1
    }
   },
-  "Crecimiento financiado: 40 % del ingreso a equipo, repartido hacia Colombia": {
-   "ingreso_2027": 42961.56723338538,
-   "ingreso_2028": 76056.03299854821,
-   "ingreso_2029": 110588.07129479018,
-   "ingreso_36": 229605.67152672377,
-   "ritmo_anual_36": 129364.86123159679,
-   "contribucion_36": -69343.08613832814,
-   "clientes_36": 80.19592260545696,
-   "comerciales_36": 5.105667426796888,
+  "Abrir afuera: +1 comercial en México, Norteamérica y España": {
+   "ingreso_2027": 87847.57404935737,
+   "ingreso_2028": 135039.8289389336,
+   "ingreso_2029": 170132.73675413878,
+   "ingreso_36": 393020.1397424298,
+   "ritmo_anual_36": 185599.9887495689,
+   "ritmo_anual_12": 115042.68802926393,
+   "contribucion_12": -109552.42595064265,
+   "clientes_12": 35.858918659902464,
+   "contribucion_36": -199179.8602575698,
+   "clientes_36": 89.86261747212146,
+   "comerciales_36": 6.0,
    "cambios": {
-    "fraccion reinvertida en equipo": 0.4,
-    "peso en la reinversion CO IES": 2,
-    "peso en la reinversion CO empresas": 2,
-    "peso en la reinversion MX empresas": 0.5,
-    "peso en la reinversion NA IES": 0.5,
-    "peso en la reinversion Espana": 0.5
+    "comerciales asignados MX empresas": 1.25,
+    "comerciales asignados NA IES": 1.25,
+    "comerciales asignados Espana": 1.25
    }
   },
   "Afuera con aliados: sin comerciales propios, una cuenta al mes por aliados en cada frente": {
-   "ingreso_2027": 40215.05188873614,
-   "ingreso_2028": 63556.36058939864,
-   "ingreso_2029": 81859.67899343847,
-   "ingreso_36": 185631.09147157325,
-   "ritmo_anual_36": 90067.40489351308,
-   "contribucion_36": 31731.09147157321,
-   "clientes_36": 62.96922248414738,
+   "ingreso_2027": 70420.97092597061,
+   "ingreso_2028": 96537.37899251518,
+   "ingreso_2029": 116773.42709063535,
+   "ingreso_36": 283731.77700912114,
+   "ritmo_anual_36": 125696.83157770103,
+   "ritmo_anual_12": 85098.27643339838,
+   "contribucion_12": 17620.970925970607,
+   "clientes_12": 27.33110331213909,
+   "contribucion_36": 125331.7770091213,
+   "clientes_36": 58.21148139672309,
    "comerciales_36": 2.25,
    "cambios": {
     "comerciales asignados MX empresas": 0,
@@ -683,17 +773,42 @@
     "fraccion vendida por aliados Espana": 1
    }
   },
+  "Crecimiento financiado: 40 % del ingreso a equipo, repartido hacia Colombia": {
+   "ingreso_2027": 84401.91748752861,
+   "ingreso_2028": 157012.260205268,
+   "ingreso_2029": 247717.79481353614,
+   "ingreso_36": 489131.97250633274,
+   "ritmo_anual_36": 302203.44938317634,
+   "ritmo_anual_12": 118977.63730885304,
+   "contribucion_12": -13360.45304017079,
+   "clientes_12": 29.464502629562965,
+   "contribucion_36": 108235.4180981323,
+   "clientes_36": 89.26879197312961,
+   "comerciales_36": 7.569479083358129,
+   "cambios": {
+    "fraccion reinvertida en equipo": 0.4,
+    "peso en la reinversion CO IES": 2,
+    "peso en la reinversion CO empresas": 2,
+    "peso en la reinversion CO grandes": 2,
+    "peso en la reinversion MX empresas": 0.5,
+    "peso en la reinversion NA IES": 0.5,
+    "peso en la reinversion Espana": 0.5
+   }
+  },
   "Colombia primero con valor por cliente": {
-   "ingreso_2027": 67877.84101029148,
-   "ingreso_2028": 143452.14354448332,
-   "ingreso_2029": 207885.94097688873,
-   "ingreso_36": 419215.9255316635,
-   "ritmo_anual_36": 235333.33775784343,
-   "contribucion_36": 70015.92553166338,
-   "clientes_36": 101.85650690603998,
+   "ingreso_2027": 95553.49368182466,
+   "ingreso_2028": 171544.1516270818,
+   "ingreso_2029": 238967.7825292606,
+   "ingreso_36": 506065.42783816706,
+   "ritmo_anual_36": 267789.97273319215,
+   "ritmo_anual_12": 133364.25407218936,
+   "contribucion_12": -22346.506318175336,
+   "clientes_12": 34.569133416815035,
+   "contribucion_36": 152365.42783816703,
+   "clientes_36": 97.01766835600448,
    "comerciales_36": 4.0,
    "cambios": {
-    "comerciales asignados CO empresas": 1.75,
+    "comerciales asignados CO empresas": 1.5,
     "personas de expansion CO IES": 1,
     "personas de expansion CO empresas": 0.5,
     "fraccion con licencia CO IES": 0.2,
@@ -702,16 +817,19 @@
    }
   },
   "Colombia primero con valor por cliente y afuera con aliados": {
-   "ingreso_2027": 67825.49894570898,
-   "ingreso_2028": 143949.3866015948,
-   "ingreso_2029": 208747.46522904045,
-   "ingreso_36": 420522.35077634425,
-   "ritmo_anual_36": 236356.55064099355,
-   "contribucion_36": 145122.3507763444,
-   "clientes_36": 104.74033499096879,
+   "ingreso_2027": 95501.1516172422,
+   "ingreso_2028": 172041.39468419313,
+   "ingreso_2029": 239829.30678141268,
+   "ingreso_36": 507371.853082848,
+   "ritmo_anual_36": 268813.18561634223,
+   "ritmo_anual_12": 133648.8003205581,
+   "contribucion_12": 2201.1516172421843,
+   "clientes_12": 35.344512119579335,
+   "contribucion_36": 227471.85308284813,
+   "clientes_36": 99.9014964409333,
    "comerciales_36": 3.25,
    "cambios": {
-    "comerciales asignados CO empresas": 1.75,
+    "comerciales asignados CO empresas": 1.5,
     "personas de expansion CO IES": 1,
     "personas de expansion CO empresas": 0.5,
     "fraccion con licencia CO IES": 0.2,
@@ -728,36 +846,276 @@
     "fraccion vendida por aliados Espana": 1
    }
   },
-  "Todo junto: Colombia primero, valor por cliente, abrir afuera y reinversión": {
-   "ingreso_2027": 89604.71869959253,
-   "ingreso_2028": 212810.44215819886,
-   "ingreso_2029": 342341.58250080183,
-   "ingreso_36": 644756.7433585932,
-   "ritmo_anual_36": 403791.1766684981,
-   "contribucion_36": -253620.4289404859,
-   "clientes_36": 181.71625454942557,
-   "comerciales_36": 12.885208123937115,
+  "Cuentas grandes: 2 personas, 2,5 cuentas nuevas al mes cada una, 25 % de conversión y ciclo de 7,5 meses": {
+   "ingreso_2027": 276560.64323263394,
+   "ingreso_2028": 568385.406183654,
+   "ingreso_2029": 770600.6426788013,
+   "ingreso_36": 1615546.6920950892,
+   "ritmo_anual_36": 825179.1264844274,
+   "ritmo_anual_12": 437191.8225856621,
+   "contribucion_12": 148160.64323263397,
+   "clientes_12": 33.795314443123715,
+   "contribucion_36": 1230346.692095088,
+   "clientes_36": 84.39106839368483,
+   "comerciales_36": 4.75,
    "cambios": {
-    "comerciales asignados CO empresas": 1.75,
+    "comerciales asignados CO grandes": 2,
+    "cuentas por comercial al mes CO grandes": 2.5,
+    "conversion CO grandes": 0.25,
+    "ciclo de venta CO grandes": 7.5,
+    "personas de expansion CO grandes": 0.5
+   }
+  },
+  "Meta 300k: cuentas grandes, Colombia primero, valor por cliente y afuera con aliados": {
+   "ingreso_2027": 301588.4818593231,
+   "ingreso_2028": 644386.664932443,
+   "ingreso_2029": 894518.0466217307,
+   "ingreso_36": 1840493.1934134967,
+   "ritmo_anual_36": 969318.6934062185,
+   "ritmo_anual_12": 486026.8927211907,
+   "contribucion_12": 157288.48185932307,
+   "clientes_12": 42.584101953328265,
+   "contribucion_36": 1407593.1934134967,
+   "clientes_36": 128.96491152282385,
+   "comerciales_36": 5.0,
+   "cambios": {
+    "comerciales asignados CO empresas": 1.5,
     "personas de expansion CO IES": 1,
     "personas de expansion CO empresas": 0.5,
-    "comerciales asignados MX empresas": 1.25,
-    "comerciales asignados NA IES": 1.25,
-    "comerciales asignados Espana": 1.25,
     "fraccion con licencia CO IES": 0.2,
     "fraccion con licencia CO empresas": 0.3,
     "fraccion vendida por aliados CO IES": 0.1,
+    "comerciales asignados MX empresas": 0,
+    "leads de marketing MX empresas": 1,
+    "fraccion vendida por aliados MX empresas": 1,
+    "comerciales asignados NA IES": 0,
+    "leads de marketing NA IES": 1,
+    "fraccion vendida por aliados NA IES": 1,
+    "comerciales asignados Espana": 0,
+    "leads de marketing Espana": 1,
+    "fraccion vendida por aliados Espana": 1,
+    "comerciales asignados CO grandes": 2,
+    "cuentas por comercial al mes CO grandes": 2.5,
+    "conversion CO grandes": 0.25,
+    "ciclo de venta CO grandes": 7.5,
+    "personas de expansion CO grandes": 0.5
+   }
+  },
+  "Todo junto: Colombia primero, valor por cliente, abrir afuera y reinversión": {
+   "ingreso_2027": 131581.1303475452,
+   "ingreso_2028": 318979.73863602564,
+   "ingreso_2029": 567863.0479413876,
+   "ingreso_36": 1018423.9169249585,
+   "ritmo_anual_36": 704202.7432505136,
+   "ritmo_anual_12": 214929.71438961438,
+   "contribucion_12": -133970.6396838458,
+   "clientes_12": 47.89643098751682,
+   "contribucion_36": 12243.066601219394,
+   "clientes_36": 196.31602561496663,
+   "comerciales_36": 17.478779869034167,
+   "cambios": {
+    "comerciales asignados CO empresas": 1.5,
+    "personas de expansion CO IES": 1,
+    "personas de expansion CO empresas": 0.5,
+    "fraccion con licencia CO IES": 0.2,
+    "fraccion con licencia CO empresas": 0.3,
+    "fraccion vendida por aliados CO IES": 0.1,
+    "comerciales asignados MX empresas": 1.25,
+    "comerciales asignados NA IES": 1.25,
+    "comerciales asignados Espana": 1.25,
     "fraccion reinvertida en equipo": 0.4,
     "peso en la reinversion CO IES": 2,
-    "peso en la reinversion CO empresas": 2
+    "peso en la reinversion CO empresas": 2,
+    "peso en la reinversion CO grandes": 2,
+    "peso en la reinversion MX empresas": 0.5,
+    "peso en la reinversion NA IES": 0.5,
+    "peso en la reinversion Espana": 0.5
    }
   }
  },
  "multiplicador_de_precio_de_equilibrio": {
-  "CO IES": 2.2623250782489777,
+  "CO IES": 2.42208132147789,
   "CO empresas": 1.0,
+  "CO grandes": 1.0,
   "MX empresas": 2.1263567209243774,
   "NA IES": 4.89204940199852,
   "Espana": 4.266372114419937
+ },
+ "meta_300k": {
+  "cambios": {
+   "comerciales asignados CO empresas": 1.5,
+   "personas de expansion CO IES": 1,
+   "personas de expansion CO empresas": 0.5,
+   "fraccion con licencia CO IES": 0.2,
+   "fraccion con licencia CO empresas": 0.3,
+   "fraccion vendida por aliados CO IES": 0.1,
+   "comerciales asignados MX empresas": 0,
+   "leads de marketing MX empresas": 1,
+   "fraccion vendida por aliados MX empresas": 1,
+   "comerciales asignados NA IES": 0,
+   "leads de marketing NA IES": 1,
+   "fraccion vendida por aliados NA IES": 1,
+   "comerciales asignados Espana": 0,
+   "leads de marketing Espana": 1,
+   "fraccion vendida por aliados Espana": 1,
+   "comerciales asignados CO grandes": 2,
+   "cuentas por comercial al mes CO grandes": 2.5,
+   "conversion CO grandes": 0.25,
+   "ciclo de venta CO grandes": 7.5,
+   "personas de expansion CO grandes": 0.5
+  },
+  "resumen": {
+   "ingreso_2027": 301588.4818593231,
+   "ingreso_2028": 644386.664932443,
+   "ingreso_2029": 894518.0466217307,
+   "ingreso_36": 1840493.1934134967,
+   "ritmo_anual_36": 969318.6934062185,
+   "ritmo_anual_12": 486026.8927211907,
+   "contribucion_12": 157288.48185932307,
+   "clientes_12": 42.584101953328265,
+   "contribucion_36": 1407593.1934134967,
+   "clientes_36": 128.96491152282385,
+   "comerciales_36": 5.0
+  },
+  "por_frente": {
+   "CO IES": {
+    "ganadas_2027": 11.004655122473434,
+    "abordadas_2027": 79.7030553507591,
+    "ingreso_2027": 24424.314067779924,
+    "clientes_12": 16.046601058724782
+   },
+   "CO empresas": {
+    "ganadas_2027": 11.33216208963793,
+    "abordadas_2027": 54.98675827612726,
+    "ingreso_2027": 29602.64580766411,
+    "clientes_12": 13.077724404986856
+   },
+   "CO grandes": {
+    "ganadas_2027": 7.940714268613754,
+    "abordadas_2027": 60.5161399907625,
+    "ingreso_2027": 241131.2944768648,
+    "clientes_12": 8.91487254516
+   },
+   "MX empresas": {
+    "ganadas_2027": 1.2861479122332378,
+    "abordadas_2027": 12.075015025078493,
+    "ingreso_2027": 2034.3601351734837,
+    "clientes_12": 1.2022013468511161
+   },
+   "NA IES": {
+    "ganadas_2027": 1.1763807979137746,
+    "abordadas_2027": 12.222980222975085,
+    "ingreso_2027": 2072.5937561651667,
+    "clientes_12": 1.787564506820418
+   },
+   "Espana": {
+    "ganadas_2027": 1.787126798524617,
+    "abordadas_2027": 12.121268205312326,
+    "ingreso_2027": 2323.2736156755673,
+    "clientes_12": 1.5551380907850914
+   }
+  },
+  "si_falla": {
+   "Ticket promedio de USD 15.000 en vez de 25.000": {
+    "ingreso_2027": 228357.69988439183,
+    "ingreso_2028": 555588.4019388487,
+    "ingreso_2029": 822106.8693205453,
+    "ingreso_36": 1606052.9711437859,
+    "ritmo_anual_36": 905938.6698087852,
+    "ritmo_anual_12": 388677.70239973336,
+    "contribucion_12": 84057.69988439178,
+    "clientes_12": 42.584101953328265,
+    "contribucion_36": 1173152.971143785,
+    "clientes_36": 128.96491152282383,
+    "comerciales_36": 5.0,
+    "cambios": {
+     "paquete inicial CO grandes": 15000
+    }
+   },
+   "Conversión de 20 % en vez de 25 %": {
+    "ingreso_2027": 255873.04274994822,
+    "ingreso_2028": 544524.223975938,
+    "ingreso_2029": 791013.2078111529,
+    "ingreso_36": 1591410.4745370392,
+    "ritmo_anual_36": 876525.8405118594,
+    "ritmo_anual_12": 410721.52972407395,
+    "contribucion_12": 111573.04274994828,
+    "clientes_12": 40.975744323431634,
+    "contribucion_36": 1158510.4745370387,
+    "clientes_36": 123.56839689316433,
+    "comerciales_36": 5.0,
+    "cambios": {
+     "conversion CO grandes": 0.2
+    }
+   },
+   "Ciclo de 9 meses en vez de 7,5": {
+    "ingreso_2027": 277245.5500340033,
+    "ingreso_2028": 613619.6950235709,
+    "ingreso_2029": 870797.9131838848,
+    "ingreso_36": 1761663.158241459,
+    "ritmo_anual_36": 944698.2278936594,
+    "ritmo_anual_12": 455639.4914922933,
+    "contribucion_12": 132945.55003400336,
+    "clientes_12": 41.74686982277208,
+    "contribucion_36": 1328763.158241459,
+    "clientes_36": 127.55778439871935,
+    "comerciales_36": 5.0,
+    "cambios": {
+     "ciclo de venta CO grandes": 9
+    }
+   },
+   "2 cuentas nuevas por persona al mes en vez de 2,5": {
+    "ingreso_2027": 260934.78225761678,
+    "ingreso_2028": 549670.579850071,
+    "ingreso_2029": 797940.2454592228,
+    "ingreso_36": 1608545.6075669106,
+    "ritmo_anual_36": 888392.8410377395,
+    "ritmo_anual_12": 414901.41536323144,
+    "contribucion_12": 116634.78225761693,
+    "clientes_12": 41.138250557634855,
+    "contribucion_36": 1175645.6075669108,
+    "clientes_36": 123.89588443857204,
+    "comerciales_36": 5.0,
+    "cambios": {
+     "cuentas por comercial al mes CO grandes": 2
+    }
+   },
+   "Una persona en cuentas grandes en vez de dos": {
+    "ingreso_2027": 199922.79361102078,
+    "ingreso_2028": 406563.804363476,
+    "ingreso_2029": 601631.4926461478,
+    "ingreso_36": 1208118.0906206446,
+    "ritmo_anual_36": 697569.6442600418,
+    "ritmo_anual_12": 308072.5088316287,
+    "contribucion_12": 79622.79361102088,
+    "clientes_12": 38.96827156091747,
+    "contribucion_36": 847218.0906206438,
+    "clientes_36": 114.98480818911457,
+    "comerciales_36": 4.0,
+    "cambios": {
+     "comerciales asignados CO grandes": 1
+    }
+   },
+   "Todo lo anterior junto": {
+    "ingreso_2027": 127107.02473365828,
+    "ingreso_2028": 280082.7084423866,
+    "ingreso_2029": 433174.25403710466,
+    "ingreso_36": 840363.9872131496,
+    "ritmo_anual_36": 506587.028917194,
+    "ritmo_anual_12": 202403.45519778866,
+    "contribucion_12": 6807.024733658247,
+    "clientes_12": 37.20971818822719,
+    "contribucion_36": 479463.9872131496,
+    "clientes_36": 108.46742515804257,
+    "comerciales_36": 4.0,
+    "cambios": {
+     "paquete inicial CO grandes": 15000,
+     "conversion CO grandes": 0.2,
+     "ciclo de venta CO grandes": 9,
+     "cuentas por comercial al mes CO grandes": 2,
+     "comerciales asignados CO grandes": 1
+    }
+   }
+  }
  }
 }

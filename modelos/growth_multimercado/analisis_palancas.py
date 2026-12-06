@@ -7,6 +7,8 @@
 2. Valor de una persona más (comercial o de expansión) en cada frente a 36 meses.
 3. Sensibilidad: cada palanca un 30 % abajo y arriba, el resto como en la base.
 4. Escenarios de asignación del equipo para 2027 a 2029.
+5. Qué tendría que ser verdad para que una persona comercial se pague en cada frente.
+6. Meta de USD 300.000 en 2027: el escenario que llega y qué pasa si falla cada supuesto.
 """
 import json
 import os
@@ -18,12 +20,13 @@ warnings.filterwarnings("ignore")
 import pysd  # noqa: E402
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-F = ["CO IES", "CO empresas", "MX empresas", "NA IES", "Espana"]
+F = ["CO IES", "CO empresas", "CO grandes", "MX empresas", "NA IES", "Espana"]
 COLS = (["ingreso POK total", "Ingreso acumulado POK", "Contribucion acumulada POK", "clientes totales",
          "comerciales totales"]
         + [f"{b} {k}" for k in F for b in ("Clientes", "Ingreso acumulado", "Contribucion acumulada",
                                              "ingreso por credenciales", "ingreso por licencias", "compras iniciales",
-                                             "recompra", "precio por credencial", "ingreso POK")])
+                                             "recompra", "precio por credencial", "ingreso POK",
+                                             "ganadas", "abordaje")])
 
 _tmp = tempfile.mkdtemp()
 _MODELO = pysd.read_vensim(shutil.copy(os.path.join(AQUI, "growth_multimercado.mdl"), _tmp))
@@ -40,6 +43,9 @@ def resumen(r):
         "ingreso_2027": float(acc.loc[12]), "ingreso_2028": float(acc.loc[24] - acc.loc[12]),
         "ingreso_2029": float(acc.loc[36] - acc.loc[24]), "ingreso_36": float(acc.loc[36]),
         "ritmo_anual_36": float(r["ingreso POK total"].loc[36] * 12),
+        "ritmo_anual_12": float(r["ingreso POK total"].loc[12] * 12),
+        "contribucion_12": float(r["Contribucion acumulada POK"].loc[12]),
+        "clientes_12": float(r["clientes totales"].loc[12]),
         "contribucion_36": float(r["Contribucion acumulada POK"].loc[36]),
         "clientes_36": float(r["clientes totales"].loc[36]),
         "comerciales_36": float(r["comerciales totales"].loc[36]),
@@ -119,41 +125,40 @@ def main():
     res["sensibilidad"] = sens
 
     # 4. escenarios
+    afuera_aliados = {f"{b} {k}": v for k in ("MX empresas", "NA IES", "Espana")
+                      for b, v in (("comerciales asignados", 0), ("leads de marketing", 1),
+                                   ("fraccion vendida por aliados", 1))}
+    colombia = {"comerciales asignados CO empresas": 1.5, "personas de expansion CO IES": 1,
+                "personas de expansion CO empresas": 0.5}
+    valor = {"personas de expansion CO IES": 1, "personas de expansion CO empresas": 0.5,
+             "fraccion con licencia CO IES": 0.2, "fraccion con licencia CO empresas": 0.3,
+             "fraccion vendida por aliados CO IES": 0.1}
+    afuera_com = {"comerciales asignados MX empresas": 1.25, "comerciales asignados NA IES": 1.25,
+                  "comerciales asignados Espana": 1.25}
+    reinversion = {"fraccion reinvertida en equipo": 0.4, "peso en la reinversion CO IES": 2,
+                   "peso en la reinversion CO empresas": 2, "peso en la reinversion CO grandes": 2,
+                   "peso en la reinversion MX empresas": 0.5, "peso en la reinversion NA IES": 0.5,
+                   "peso en la reinversion Espana": 0.5}
+    grandes = {"comerciales asignados CO grandes": 2, "cuentas por comercial al mes CO grandes": 2.5,
+               "conversion CO grandes": 0.25, "ciclo de venta CO grandes": 7.5,
+               "personas de expansion CO grandes": 0.5}
+    recomendado = colombia | valor | afuera_aliados
     escenarios = {
-        "Base: el equipo de hoy repartido en los cinco frentes": {},
-        "Colombia primero: +1 comercial en empresas y 1 persona de expansión": {
-            "comerciales asignados CO empresas": 1.75, "personas de expansion CO IES": 1,
-            "personas de expansion CO empresas": 0.5},
-        "Abrir afuera: +1 comercial en México, Norteamérica y España": {
-            "comerciales asignados MX empresas": 1.25, "comerciales asignados NA IES": 1.25,
-            "comerciales asignados Espana": 1.25},
-        "Valor por cliente: acompañamiento, licencias y menos comisión": {
-            "personas de expansion CO IES": 1, "personas de expansion CO empresas": 0.5,
-            "fraccion con licencia CO IES": 0.2, "fraccion con licencia CO empresas": 0.3,
-            "fraccion vendida por aliados CO IES": 0.1},
-        "Crecimiento financiado: 40 % del ingreso a equipo, repartido hacia Colombia": {
-            "fraccion reinvertida en equipo": 0.4, "peso en la reinversion CO IES": 2,
-            "peso en la reinversion CO empresas": 2, "peso en la reinversion MX empresas": 0.5,
-            "peso en la reinversion NA IES": 0.5, "peso en la reinversion Espana": 0.5},
-        "Afuera con aliados: sin comerciales propios, una cuenta al mes por aliados en cada frente": {
-            f"{b} {k}": v for k in ("MX empresas", "NA IES", "Espana")
-            for b, v in (("comerciales asignados", 0), ("leads de marketing", 1), ("fraccion vendida por aliados", 1))},
+        "Base: el equipo de hoy": {},
+        "Colombia primero: +1 comercial en empresas y 1,5 personas de expansión": colombia,
+        "Valor por cliente: acompañamiento, licencias y menos comisión": valor,
+        "Abrir afuera: +1 comercial en México, Norteamérica y España": afuera_com,
+        "Afuera con aliados: sin comerciales propios, una cuenta al mes por aliados en cada frente": afuera_aliados,
+        "Crecimiento financiado: 40 % del ingreso a equipo, repartido hacia Colombia": reinversion,
+        "Colombia primero con valor por cliente": colombia | valor,
+        "Colombia primero con valor por cliente y afuera con aliados": recomendado,
+        "Cuentas grandes: 2 personas, 2,5 cuentas nuevas al mes cada una, 25 % de conversión y ciclo de 7,5 meses":
+            grandes,
+        "Meta 300k: cuentas grandes, Colombia primero, valor por cliente y afuera con aliados": recomendado | grandes,
+        "Todo junto: Colombia primero, valor por cliente, abrir afuera y reinversión":
+            colombia | valor | afuera_com | reinversion,
     }
     res["escenarios"] = {n: resumen(correr(p)) | {"cambios": p} for n, p in escenarios.items()}
-    nombres = list(escenarios)
-    colombia_valor = dict(escenarios[nombres[1]]) | escenarios[nombres[3]]
-    res["escenarios"]["Colombia primero con valor por cliente"] = resumen(correr(colombia_valor)) | {
-        "cambios": colombia_valor}
-    con_aliados = colombia_valor | escenarios[nombres[5]]
-    res["escenarios"]["Colombia primero con valor por cliente y afuera con aliados"] = resumen(correr(con_aliados)) | {
-        "cambios": con_aliados}
-    combinado = {}
-    for n in nombres[1:4]:
-        combinado.update(escenarios[n])
-    combinado.update({"fraccion reinvertida en equipo": 0.4, "peso en la reinversion CO IES": 2,
-                      "peso en la reinversion CO empresas": 2})
-    res["escenarios"]["Todo junto: Colombia primero, valor por cliente, abrir afuera y reinversión"] = (
-        resumen(correr(combinado)) | {"cambios": combinado})
 
     # 5. qué tendría que ser verdad para que una persona comercial se pague en 36 meses en cada frente
     equilibrio = {}
@@ -172,6 +177,26 @@ def main():
             lo, hi = (m, hi) if con - sin < 0 else (lo, m)
         equilibrio[k] = hi
     res["multiplicador_de_precio_de_equilibrio"] = equilibrio
+
+    # 6. meta de USD 300.000 en 2027
+    meta = recomendado | grandes
+    rm = correr(meta)
+    ventas = {k: {"ganadas_2027": float(rm[f"ganadas {k}"].loc[0:11].sum()),
+                  "abordadas_2027": float(rm[f"abordaje {k}"].loc[0:11].sum()),
+                  "ingreso_2027": float(rm[f"Ingreso acumulado {k}"].loc[12]),
+                  "clientes_12": float(rm[f"Clientes {k}"].loc[12])} for k in F}
+    si_falla = {
+        "Ticket promedio de USD 15.000 en vez de 25.000": {"paquete inicial CO grandes": 15000},
+        "Conversión de 20 % en vez de 25 %": {"conversion CO grandes": 0.2},
+        "Ciclo de 9 meses en vez de 7,5": {"ciclo de venta CO grandes": 9},
+        "2 cuentas nuevas por persona al mes en vez de 2,5": {"cuentas por comercial al mes CO grandes": 2},
+        "Una persona en cuentas grandes en vez de dos": {"comerciales asignados CO grandes": 1},
+        "Todo lo anterior junto": {"paquete inicial CO grandes": 15000, "conversion CO grandes": 0.2,
+                                   "ciclo de venta CO grandes": 9, "cuentas por comercial al mes CO grandes": 2,
+                                   "comerciales asignados CO grandes": 1},
+    }
+    res["meta_300k"] = {"cambios": meta, "resumen": resumen(rm), "por_frente": ventas,
+                        "si_falla": {n: resumen(correr(meta | p)) | {"cambios": p} for n, p in si_falla.items()}}
 
     with open(os.path.join(AQUI, "resultados.json"), "w", encoding="utf-8") as fh:
         json.dump(res, fh, ensure_ascii=False, indent=1)
