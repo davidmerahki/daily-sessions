@@ -43,6 +43,14 @@ La meta que fijó David para 2027 es vender USD 300.000. Es 10 veces lo que HubS
 
 Con eso el modelo vende USD 301.600 en 2027.
 
+Las universidades salen a vacaciones colectivas del 15 de diciembre al 15 de enero. El [Cronograma de growth POK 2026-2027](https://docs.google.com/spreadsheets/d/1RRmqkcnrBqDIYoXE95jZjAZDx18-MBU-XYFI96a9Poc/edit) está armado en cuatro fases:
+- Antes del 15 de diciembre: decisiones, firmas y agenda de enero con las universidades.
+- Vacaciones: preparación interna, contrataciones y trabajo con empresas, cajas y EPS, que siguen trabajando.
+- Regreso, del 18 de enero al 31 de marzo.
+- Abril a diciembre.
+
+El plan de octubre quedó en las pestañas «Cronograma de octubre 2026» y «Hitos de octubre 2026».
+
 Competencia en Colombia: Acreditta, Xertify, Certika y Digisign, por lo menos. Datos de Acreditta S.A.S., del reporte de EMIS del 27-nov-2026 (Cámara de Comercio de Bogotá, sin auditar):
 
 | | 2022 | 2023 | 2024 | 2025 |
