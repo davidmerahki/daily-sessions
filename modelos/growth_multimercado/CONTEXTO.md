@@ -50,6 +50,7 @@ Pipelines de negocios (id): POK Colombia (946841908), merahki Colombia (94684190
 
 ## Modelos y artefactos
 
+- [Estrategia de growth POK 2027 en cinco frentes](https://claude.ai/artifact/YGnN6ERLKYQcWcyYSAn22X): el documento de la estrategia 2027 con los resultados de 2026, las palancas, los escenarios, la apuesta por frente y qué validar cada trimestre.
 - [Growth multimercado de POK](https://claude.ai/artifact/8xqUc2rLY8gt7FJqmYgnhq): simulador de este modelo (cinco frentes). Fuente: `generar_modelo.py`.
 - [Flywheel de credenciales](https://claude.ai/artifact/5VjtbXGjGgtFBgRnZxrXuJ): modelo del ecosistema en Colombia (instituciones, unidades, docentes, estudiantes, empresas) y la táctica T1.
 - Planes anteriores: [Plan de growth POK desde cero](https://claude.ai/code/artifact/21fbcf45-1cd5-4109-9d8f-7cc9a9c92660), [Estrategia de growth POK: cómo funciona y cómo la ejecutamos](https://claude.ai/artifact/AMPUzqsh7QBnCrb4cvNPPe) y el [Cronograma de growth POK 2026-2027](https://docs.google.com/spreadsheets/d/1RRmqkcnrBqDIYoXE95jZjAZDx18-MBU-XYFI96a9Poc/edit).
