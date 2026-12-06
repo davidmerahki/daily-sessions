@@ -14,7 +14,11 @@ Corte: HubSpot y reporte de ventas confirmadas del equipo de POK Colombia al 5 d
 
 En el modelo, las cuentas grandes de Colombia van como un segmento aparte. Son cuentas que pueden comprar 10.000 credenciales o más: cajas de compensación, EPS, universidades de más de 20.000 estudiantes, SENA, gremios y cámaras. Hay 1 cliente (Comfandi) y 4 negociaciones: UNAD (USD 70.000 cotizado), Unicafam para Nueva EPS (USD 40.000 cotizado), UNAL nacional y Univalle.
 
-Equipo: David está en el cierre de todas las negociaciones y no lleva cartera propia. Ruth lleva las cuentas y los números que estaban a nombre de David. JD prospecta IES; Francely pasó a Colombia (ETDH y colegios). La persona de expansión y activación estaba propuesta para enero de 2027.
+Equipo:
+- **Comercial:** JD (IES) y Francely (ETDH y colegios).
+- **David:** es el closer de todas las negociaciones y el lobista con cuentas grandes. No lleva cartera propia.
+- **Ruth:** opera las virtualizaciones de merahki y no tiene funciones comerciales. En los planes de octubre se le pasaron los números que estaban a nombre de David; eso ya no aplica.
+- **Contrataciones para la meta:** dos personas de cuentas grandes, una comercial de empresas y dos de expansión.
 
 ## Resultados 2026 del equipo de POK Colombia
 

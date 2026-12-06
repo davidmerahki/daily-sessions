@@ -73,7 +73,7 @@ FRENTES = [
                   "cuentas grandes."),
         negociacion=(7, "[0,200,1]", "DATO aproximado: cuentas no educativas activas en el pipeline (GIZ, Cámara Colombo "
                      "Japonesa, FOSC, Roche y otras). Unicafam para Nueva EPS está en cuentas grandes."),
-        comerciales=(0.5, "[0,10,0.25]", "PALANCA: personas comerciales dedicadas al frente (hoy parte de Ruth)."),
+        comerciales=(0.5, "[0,10,0.25]", "PALANCA: personas comerciales dedicadas al frente (hoy parte del tiempo de Francely y de David)."),
         productividad=(3, "[1,10,0.5]", "SUPUESTO: cuentas nuevas en negociación por persona al mes."),
         leads=(0, "[0,10,0.5]", "PALANCA: cuentas por mes que llegan solas (merahki, eventos, alianzas)."),
         ciclo=(6, "[2,24,0.5]", "SUPUESTO: meses de la propuesta a la decisión en empresas."),
@@ -96,8 +96,8 @@ FRENTES = [
         clientes=(1, "[0,100,1]", "DATO reporte 5-dic-2026: Comfandi compró USD 9.250 en 2026."),
         negociacion=(4, "[0,200,1]", "DATO reporte 5-dic-2026: UNAD (USD 70.000 cotizado), Unicafam para Nueva EPS "
                      "(USD 40.000 cotizado), UNAL nacional y Univalle (calientes, sin cotización)."),
-        comerciales=(0.25, "[0,10,0.25]", "PALANCA: personas dedicadas a cuentas grandes (hoy parte de Ruth); David "
-                     "está en el cierre."),
+        comerciales=(0.25, "[0,10,0.25]", "PALANCA: personas dedicadas a cuentas grandes (hoy parte del tiempo de "
+                     "David, que hace el lobby y el cierre)."),
         productividad=(2, "[0.5,10,0.5]", "SUPUESTO: cuentas grandes nuevas en negociación por persona al mes."),
         leads=(0, "[0,10,0.5]", "PALANCA: cuentas grandes por mes que llegan solas (referidos, eventos, merahki)."),
         ciclo=(9, "[2,24,0.5]", "SUPUESTO: meses de la propuesta a la decisión; deciden con comité y presupuesto anual."),
